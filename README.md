@@ -15,6 +15,8 @@ Predicting whether a patient has heart disease based on their information.
 4. Model: Logistic Regression, Random Forest
 
 ## Results
+![Confusion Matrix](images/confusion_matrix.png)
+
 | Model | Accuracy | False Negative |
 |---|---|---|
 | Logistic Regression | 88.6% | 7 |
