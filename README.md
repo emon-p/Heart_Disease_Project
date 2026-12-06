@@ -1,6 +1,6 @@
 # Heart Disease Prediction
 
-## Problem
+## Problem Statement
 Predicting whether a patient has heart disease based on their information.
 
 ## Dataset
@@ -9,6 +9,7 @@ Predicting whether a patient has heart disease based on their information.
 - Target: `HeartDisease` (1 = Patient, 0 = Normal)
 
 ## Approach
+
 1. Exploratory Data Analysis (EDA)
 2. Data cleaning and text column encoding (`pd.get_dummies`)
 3. Train-test split (80/20)
