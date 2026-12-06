@@ -27,8 +27,8 @@ Python, pandas, scikit-learn, matplotlib, seaborn, Jupyter
 
 ## How to Run
 ```bash
-git clone https://github.com/emon-p/heart-disease-prediction.git
-cd heart-disease-prediction
+git clone https://github.com/emon-p/Heart_Disease_Project.git
+cd Heart_Disease_Project
 pip install -r requirements.txt
 jupyter notebook
 ````
