@@ -1,0 +1,42 @@
+# Heart Disease Prediction
+
+## Problem
+Predicting whether a patient has heart disease based on their information.
+
+## Dataset
+- Source: Kaggle (Heart Failure Prediction)
+- 918 rows, 12 features
+- Target: `HeartDisease` (1 = Patient, 0 = Normal)
+
+## Approach
+1. Exploratory Data Analysis (EDA)
+2. Data cleaning and text column encoding (`pd.get_dummies`)
+3. Train-test split (80/20)
+4. Model: Logistic Regression, Random Forest
+
+## Results
+| Model | Accuracy | False Negative |
+|---|---|---|
+| Logistic Regression | 88.6% | 7 |
+| Random Forest | 88.0% | 11 |
+
+In healthcare, it is important to keep the negatives low, so logistic regression is considered good.
+
+## Tech Stack
+Python, pandas, scikit-learn, matplotlib, seaborn, Jupyter
+
+## How to Run
+```bash
+git clone https://github.com/emon-p/heart-disease-prediction.git
+cd heart-disease-prediction
+pip install -r requirements.txt
+jupyter notebook
+````
+
+## Future Improvements
+- Hyperparameter tuning (GridSearchCV)
+- Aro model try (XGBoost)
+- Building a web app with Streamlit
+
+## Author
+Emon Prajapati
