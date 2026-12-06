@@ -21,6 +21,7 @@ Predicting whether a patient has heart disease based on their information.
 |---|---|---|
 | Logistic Regression | 88.6% | 7 |
 | Random Forest | 88.0% | 11 |
+| Logistic Regression (tuned, C=0.1) | 87.0% | 9 |
 
 In healthcare, it is important to keep the negatives low, so logistic regression is considered good.
 
